@@ -248,3 +248,7 @@ Developed as part of the **CodeAlpha Data Science Internship**.
 ## 📜 Disclaimer
 
 This project is intended for educational and demonstration purposes. Price predictions are estimates derived from the dataset and machine learning model, and actual resale prices may vary.
+
+## 📸 Project Dashboard
+
+![AutoValue AI Dashboard](screenshots/dashboard.png)
